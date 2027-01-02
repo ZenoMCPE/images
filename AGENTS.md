@@ -2,10 +2,11 @@
 
 ## Pull request descriptions
 
-Use the [PR template](.github/pull_request_template.md) for every PR,
-including drafts opened through the CLI or API. Fill in the required sections.
+Use the [PR template](.github/pull_request_template.md) for PRs you open,
+including drafts created through the CLI or API. Fill in the required sections.
 Update **Review notes** and **Proof** after each round, including what remains
-unverified.
+unverified. The automated weekly rules sync keeps its own description and
+review exemption.
 
 Follow [Delivery rules](#delivery-rules) to run `codex-review --pr` or
 `converge-pr` on the pushed draft. Preserve the generated
