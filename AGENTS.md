@@ -1,5 +1,20 @@
 # Images agent guide
 
+## Pull request descriptions
+
+Use the [PR template](.github/pull_request_template.md) for PRs you open,
+including drafts created through the CLI or API. Fill in the required sections.
+Update **Review notes** and **Proof** after each round, including what remains
+unverified. The automated weekly rules sync keeps its own description and
+review exemption.
+
+Follow [Delivery rules](#delivery-rules) to run `codex-review --pr` or
+`converge-pr` on the pushed draft. Preserve the generated
+**Review** section when editing the body. If the tool is unavailable or
+fails to publish, keep the PR in draft and report the blocker. Verify that
+`Review record` passes on the current head before marking the PR ready or
+merging it.
+
 ## Delivery rules
 
 For these rules, a risky change touches a published tag, a patched runtime, or
